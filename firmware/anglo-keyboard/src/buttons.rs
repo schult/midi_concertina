@@ -82,10 +82,12 @@ pub async fn scan_task(
 
         mux.select(buttons[i].index());
 
+        const CENTER: i32 = 1241;
         let raw = adc.read(&mut adc_pin, adc::SampleTime::CYCLES160_5).await;
-        if raw < 500 {
+        let mag = (raw as i32 - CENTER).abs();
+        if mag > 740 {
             button_state |= 1 << i;
-        } else if raw > 600 {
+        } else if mag < 640 {
             button_state &= !(1 << i);
         }
         button_state_sender.send(button_state);
