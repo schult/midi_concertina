@@ -89,17 +89,15 @@ const TABLE_POINTS: usize = 256;
 const MAGNITUDE_TABLE: [TableEntry; TABLE_POINTS] = generate_volume_table();
 
 const fn generate_volume_table() -> [TableEntry; TABLE_POINTS] {
-    const VOLUME_MIN: f32 = 0.0;
-    const VOLUME_BREAK: f32 = 3840.0;
     const VOLUME_MAX: f32 = 16383.0;
 
-    const X1: [f32; 4] = [0.0, 0.125, 0.125, 1.0];
-    const Y1: [f32; 4] = [VOLUME_MIN, VOLUME_MIN, VOLUME_BREAK, VOLUME_BREAK];
+    const X1: [f32; 4] = [0.0, 0.33834536, 0.93745766, 1.0];
+    const Y1: [f32; 4] = [0.0, 0.0, 0.061519806 * VOLUME_MAX, 0.074577924 * VOLUME_MAX];
     const N1: usize = TABLE_POINTS / 10;
     const P1: usize = N1 * 10;
 
-    const X2: [f32; 4] = [0.0, 0.1, 0.3, 1.0];
-    const Y2: [f32; 4] = [VOLUME_BREAK, VOLUME_BREAK, VOLUME_MAX, VOLUME_MAX];
+    const X2: [f32; 4] = [0.0, 0.04328911, 0.49290856, 1.0];
+    const Y2: [f32; 4] = [0.074577924 * VOLUME_MAX, 0.14051859 * VOLUME_MAX, VOLUME_MAX, VOLUME_MAX];
     const N2: usize = TABLE_POINTS - N1;
     const P2: usize = N2 * 10;
 
