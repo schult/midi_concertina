@@ -89,14 +89,14 @@ const TABLE_POINTS: usize = 256;
 const MAGNITUDE_TABLE: [TableEntry; TABLE_POINTS] = generate_volume_table();
 
 const fn generate_volume_table() -> [TableEntry; TABLE_POINTS] {
-    const VOLUME_MAX: f32 = 16383.0;
+    const VOLUME_MAX: TableEntry = 0x3FFF;
     const X: [f32; 4] = [0.0, 0.1, 0.3, 1.0];
-    const Y: [f32; 4] = [0.0, 0.0, VOLUME_MAX, VOLUME_MAX];
+    const Y: [f32; 4] = [0.0, 0.0, 1.0, 1.0];
     const CURVE_POINTS: usize = TABLE_POINTS * 10;
-    bezier::<TABLE_POINTS, CURVE_POINTS>(&X, &Y)
+    bezier::<VOLUME_MAX, TABLE_POINTS, CURVE_POINTS>(&X, &Y)
 }
 
-const fn bezier<const N: usize, const CURVE_POINTS: usize>(
+const fn bezier<const SCALE: TableEntry, const N: usize, const CURVE_POINTS: usize>(
     x: &[f32; 4],
     y: &[f32; 4],
 ) -> [TableEntry; N] {
@@ -136,7 +136,7 @@ const fn bezier<const N: usize, const CURVE_POINTS: usize>(
                 let y1 = curve_y[j];
                 let y2 = curve_y[j + 1];
                 let y = y1 + t * (y2 - y1);
-                table[i] = round(y) as TableEntry;
+                table[i] = round(y * SCALE as f32) as TableEntry;
                 break;
             }
             j += 1;
