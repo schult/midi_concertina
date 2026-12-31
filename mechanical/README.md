@@ -522,17 +522,32 @@ around each bellows valley. Align the knots with the seam in the Tyvek.
 
 ![Bellows Elastic 1](docs/images/bellows-elastic-1.jpg)
 
+
 ### Cable Guide
 
-TODO: Thread cable through guide
-TODO: Crimp connectors
-TODO: Trim cable
-TODO: Connect cable (through bellows!)
-TODO: Flash keyboards
-TODO: Screw cable guide to standoffs (one M3 x 6mm screw at each end)
+Cut a 910mm length of ribbon cable. Make marks 100mm and 200mm from each end.
+Then thread it through the cable guide as shown (note the position of the red
+stripe that indicates pin one) so that the 200mm marks are roughly positioned
+where the cable emerges from the guide.
+
+![Cable Guide 1](docs/images/cable-guide-1.jpg)
+
+Crimp the connectors for one end - the first at the 100mm mark and the second at
+the end of the cable. Make sure the connectors face the correct side of the
+cable and that pin one is lined up with the cable's red stripe.
+
+![Cable Guide 2](docs/images/cable-guide-2.jpg)
+
+Crimp the connectors for the other end of the cable in the same way.
+
+![Cable Guide 3](docs/images/cable-guide-3.jpg)
 
 
 ### Close the Box
+
+TODO: Connect cable (through bellows!)
+TODO: Flash keyboards
+TODO: Screw cable guide to standoffs (one M3 x 6mm screw at each end)
 
 TODO
 
