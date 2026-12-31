@@ -604,9 +604,16 @@ and the cable guide is not twisted.
 
 Match the hand straps to the correct ends of the instrument (they should curve
 toward the player once installed). Use an M3 x 8mm screw with a #6 finishing
-washer to attach the short end of the strap to the handrest. Insert the long end
-of the strap into the buckle.
+washer to attach the short end of the strap to the handrest.
 
+![Hand Strap 1](docs/images/hand-strap-1.jpg)
+![Hand Strap 2](docs/images/hand-strap-2.jpg)
+
+Insert the long end of the strap into the buckle.
+
+![Hand Strap 3](docs/images/hand-strap-3.jpg)
+
+![Complete](docs/images/complete.jpg)
 
 ## License
 
