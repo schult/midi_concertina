@@ -545,11 +545,59 @@ Crimp the connectors for the other end of the cable in the same way.
 
 ### Close the Box
 
-TODO: Connect cable (through bellows!)
-TODO: Flash keyboards
-TODO: Screw cable guide to standoffs (one M3 x 6mm screw at each end)
+Use an M3 x 6mm screw to secure the cable guide to the PCB standoff on the right
+hand assembly.
 
-TODO
+![Cable Connection Right 1](docs/images/cable-connection-right-1.jpg)
+
+Fold the cable under the guide and press the first connector into place on the
+keyboard PCBA.
+
+![Cable Connection Right 2](docs/images/cable-connection-right-2.jpg)
+
+Press the second connector into place on the controller PCBA.
+
+![Cable Connection Right 3](docs/images/cable-connection-right-3.jpg)
+
+Flash the firmware to the right keyboard PCBA.
+
+Place a trim piece behind the right faceplate.
+
+![Assembly Right 1](docs/images/assembly-right-1.jpg)
+
+Then place the faceplate and trim over the buttons of the right hand assembly.
+Secure the entire assembly to the bellows with six M3 x 40mm screws. Make sure
+the bellows seam faces down when the concertina is in playing position.
+
+![Assembly Right 2](docs/images/assembly-right-2.jpg)
+![Assembly Right 3](docs/images/assembly-right-3.jpg)
+
+Use an M3 x 6mm screw to secure the cable guide to the PCB standoff on the left
+hand assembly.
+
+![Cable Connection Left 1](docs/images/cable-connection-left-1.jpg)
+
+Fold the cable under the guide and press the first connector into place on the
+keyboard PCBA.
+
+![Cable Connection Left 2](docs/images/cable-connection-left-2.jpg)
+
+Press the second connector into place on the controller PCBA.
+
+![Cable Connection Left 3](docs/images/cable-connection-left-3.jpg)
+
+Flash the firmware to the left keyboard PCBA.
+
+Place a trim piece behind the left faceplate.
+
+![Assembly Left 1](docs/images/assembly-left-1.jpg)
+
+Then place the faceplate and trim over the buttons of the left hand assembly.
+Secure the entire assembly to the bellows with six M3 x 40mm screws. Make sure
+the left hand assembly is oriented correctly relative to the right hand assembly
+and the cable guide is not twisted.
+
+![Assembly Left 2](docs/images/assembly-left-2.jpg)
 
 
 ### Hand Straps
