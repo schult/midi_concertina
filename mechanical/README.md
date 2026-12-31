@@ -26,7 +26,7 @@
 | 24" x 20" | [Tyvek 1073D](https://www.etsy.com/listing/1759067642/75-grams-025mm-thickness-kraft-paper) |
 | 16" x 20" | [2-Ply Museum Board](https://www.dickblick.com/items/rising-museum-board-32-x-40-x-2-ply-natural-sheet/) |
 |           | [PVA Glue](https://www.dickblick.com/products/gorilla-wood-glue/) |
-|           | [CA Glue](https://www.dickblick.com/products/gorilla-super-glue/) |
+|           | [CA Glue Gel](https://www.dickblick.com/products/gorilla-super-glue-gel/) |
 |           | [1.5mm Elastic Cord](https://www.beadtin.com/products/black-1-5mm-round-elastic-cord-22m) |
 |         1 | Controller PCBA |
 |         1 | Left Keyboard PCBA |
@@ -442,41 +442,85 @@ secure the PCBA with one M3 x 6mm screw.
 
 Cut a 516mm x 488mm piece of Tyvek. Also cut 42 25mm Tyvek squares.
 
+![Tyvek Dimensions](docs/images/bellows-tyvek-dimensions.jpg)
+
 Mark the card locations on the back side of the Tyvek. Cards should be on an
 84mm x 32mm grid. The first set of cards should hang about halfway off the edge
 of the Tyvek, so that when the Tyvek is glued into a tube, the seam falls in the
 middle of the cards instead of on the corners. A template to help quickly mark
 card locations is included as a layer in [BellowsCards.dxf](BellowsCards.dxf).
 
+![Tyvek Marking 1](docs/images/bellows-tyvek-marking-1.jpg)
+![Tyvek Marking 2](docs/images/bellows-tyvek-marking-2.jpg)
+![Tyvek Marking 3](docs/images/bellows-tyvek-marking-3.jpg)
+![Tyvek Marking 4](docs/images/bellows-tyvek-marking-4.jpg)
+
 Cut 84 cards in the shape found in layer `0` of
 [BellowsCards.dxf](BellowsCards.dxf).
 
-Glue the cards down to the Tyvek using PVA glue. Use enough glue that you see a
-little squeeze-out when you press each card down. Allow the glue to dry before
-continuing.
+![Bellows Cards Cut](docs/images/bellows-cards-cut.jpg)
 
-Fold the Tyvek along the bellows peaks and valleys. Glue 25mm Tyvek squares
-across the cards that meet at the bellows valleys to act as a hinge. Allow the
+Glue the cards down to the Tyvek using PVA glue. Use enough glue that you see a
+little squeeze-out when you press each card down. Wipe up excess glue. Allow the
 glue to dry before continuing.
 
-Flatten the Tyvek back out, then fold along two sets of corners so that the seam
-lines up. Check that the card corners line up. Place a piece of waxed paper
-inside the bellows under the seam to prevent gluing it to the opposite side.
-Apply glue to the exposed cards and glue the entire seam closed. Allow the glue
-to dry before continuing.
+![Bellows Cards Glue 1](docs/images/bellows-cards-glue-1.jpg)
+![Bellows Cards Glue 1](docs/images/bellows-cards-glue-2.jpg)
+![Bellows Cards Glue 1](docs/images/bellows-cards-glue-3.jpg)
+![Bellows Cards Glue 1](docs/images/bellows-cards-glue-4.jpg)
 
-Open the bellows into a hexagonal tube, but do not fold the peaks and valleys
-yet. Press the bellows frames into each end, pushing them past their final
-position. Apply CA glue to the Tyvek where the frames will go. Pull the frames
-out to their final position, and fold the Tyvek around them, being careful not
-to block or clog the screw inserts. Allow the glue to dry before continuing.
+Fold the Tyvek along the bellows peaks and valleys.
 
-Fold the valleys in and the peaks out. Adjust the gussets so they fold
-symmetrically.
+![Bellows Hinge Fold](docs/images/bellows-hinge-fold.jpg)
+
+Glue 25mm Tyvek squares across the cards that meet at the bellows valleys to act
+as a hinge. Allow the glue to dry before continuing.
+
+![Bellows Hinge Glue 1](docs/images/bellows-hinge-glue-1.jpg)
+![Bellows Hinge Glue 2](docs/images/bellows-hinge-glue-2.jpg)
+
+Using a bellows frame as a template, mark and cut the corner reliefs in the edge
+of the tyvek.
+
+![Bellows Corner Relief 1](docs/images/bellows-corner-relief-1.jpg)
+![Bellows Corner Relief 2](docs/images/bellows-corner-relief-2.jpg)
+![Bellows Corner Relief 3](docs/images/bellows-corner-relief-3.jpg)
+![Bellows Corner Relief 4](docs/images/bellows-corner-relief-4.jpg)
+
+Flatten the Tyvek back out.
+
+![Bellows Seam 1](docs/images/bellows-seam-1.jpg)
+
+Then fold along two sets of corners so that the seam lines up. Check that the
+card corners line up.
+
+![Bellows Seam 2](docs/images/bellows-seam-2.jpg)
+![Bellows Seam 3](docs/images/bellows-seam-3.jpg)
+
+Place a piece of waxed paper inside the bellows under the seam to prevent gluing
+it to the opposite side. Apply glue to the exposed cards and glue the entire
+seam closed. Allow the glue to dry before continuing.
+
+![Bellows Seam 4](docs/images/bellows-seam-4.jpg)
+![Bellows Seam 5](docs/images/bellows-seam-5.jpg)
+
+Open the bellows into a hexagonal tube. Press the bellows frames into each end,
+pushing them past their final position. Apply CA glue to the exposed Tyvek.
+
+![Bellows Frame 1](docs/images/bellows-frame-1.jpg)
+![Bellows Frame 2](docs/images/bellows-frame-2.jpg)
+
+Pull the frames out to their final position and fold the Tyvek around them,
+being careful not to block the screw inserts. Fold the valleys in and the peaks
+out. Adjust the gussets so they fold symmetrically.
+
+![Bellows Frame 3](docs/images/bellows-frame-3.jpg)
+![Bellows Frame 4](docs/images/bellows-frame-4.jpg)
 
 Tie seven loops of elastic cord about 270mm in circumference, and place one
 around each bellows valley. Align the knots with the seam in the Tyvek.
 
+![Bellows Elastic 1](docs/images/bellows-elastic-1.jpg)
 
 ### Cable Guide
 
